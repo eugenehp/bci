@@ -1,0 +1,14 @@
+[package]
+name = "nifti-viewer"
+version = "0.0.1"
+description = "A minimal wgpu + egui desktop app for visualizing NIfTI/fMRI data"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+eframe.workspace = true
+egui.workspace = true
+rfd.workspace = true
+bci = { version = "0.0.1", path = "../bci" }

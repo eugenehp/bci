@@ -1,0 +1,19 @@
+[workspace]
+members = [
+    "crates/bci",
+    "crates/nifti-viewer",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2024"
+license = "MIT OR Apache-2.0"
+authors = ["BCI Contributors"]
+
+[workspace.dependencies]
+anyhow = "1"
+ndarray = "0.16"
+nifti = { version = "0.17", features = ["ndarray_volumes"] }
+eframe = { version = "0.31", default-features = false, features = ["wgpu", "default_fonts", "wayland", "x11"] }
+egui = "0.31"
+rfd = "0.15"

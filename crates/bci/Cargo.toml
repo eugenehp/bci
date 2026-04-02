@@ -1,0 +1,12 @@
+[package]
+name = "bci"
+version = "0.0.1"
+description = "Core helpers for loading NIfTI fMRI volumes and extracting 2D slices"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+ndarray.workspace = true
+nifti.workspace = true
